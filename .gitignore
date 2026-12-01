@@ -1,0 +1,26 @@
+# macOS Finder & system files
+.DS_Store
+**/.DS_Store
+.AppleDouble
+.LSOverride
+
+# Swift Package Manager & Xcode build artifacts
+.build/
+macOS/.build/
+.swiftpm/
+macOS/.swiftpm/
+DerivedData/
+*.xcuserstate
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+
+# Prebuilt app bundle (build locally with ./macOS/build_app.sh or distribute via GitHub Releases)
+JBL DSP Software.app/
+
+# Original Windows binaries & USB driver installer (not tracked in git)
+DSP Software/
+usb drive.EXE
+
+# Local GitHub upload helper & release archive
+upload_to_github.sh
+JBL-DSP-Software-macOS.zip
